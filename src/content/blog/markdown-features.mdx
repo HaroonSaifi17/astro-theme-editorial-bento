@@ -1,0 +1,32 @@
+---
+title: "Writing Markdown and MDX Guide"
+description: "A comprehensive guide on how to write MDX posts, configure syntax highlighting, and use embedded components."
+pubDate: 2026-07-07
+heroImage: "/images/og-default.png"
+category: "Guide"
+tags: ["markdown", "mdx", "tutorial"]
+---
+
+This theme comes with full MDX support, which means you can write standard markdown or import interactive Svelte components directly into your blog posts.
+
+## Markdown Syntax Cheat Sheet
+
+Here's a quick reference guide of common markdown styles.
+
+### Code Blocks
+
+Syntax highlighting is powered by `rehype-pretty-code`. You can define code blocks with language indicators:
+
+```javascript
+const greet = (name) => {
+  console.log(`Hello, ${name}!`);
+};
+```
+
+### Formatting
+
+- **Bold text** or *italic text*
+- [Interactive Links](https://astro.build)
+- Bulleted list:
+  - Item A
+  - Item B

@@ -1,0 +1,29 @@
+---
+title: "Project Alpha: Scalable SaaS Architecture"
+description: "A detailed breakdown of how we designed, built, and shipped a high-traffic SaaS dashboard for real-time analytics."
+pubDate: 2026-07-08
+heroImage: "/images/og-default.png"
+heroImageCrop: true
+heroImagePosition: "center"
+role: "Lead Architect"
+timeline: "6 Months"
+stack: ["React", "TypeScript", "Node.js", "PostgreSQL", "Docker"]
+liveUrl: "https://example.com"
+repoUrl: "https://github.com"
+category: "SaaS Development"
+tags: ["system-design", "database", "analytics"]
+---
+
+## Project Overview
+
+This case study showcases the technical architecture and challenges involved in building **Project Alpha**, a real-time SaaS platform.
+
+### Key Objectives
+
+1. Maintain under-100ms dashboard latency under high read-write pressure.
+2. Build reusable dashboard widgets using Svelte and React.
+3. Deploy containerized environments using Docker.
+
+## Architecture
+
+We selected React for component modularity, combined with a fast Node.js backend. All real-time telemetry was processed via WebSockets and indexed in PostgreSQL.

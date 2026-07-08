@@ -1,0 +1,17 @@
+/* TEAM */
+Author: Jane Doe
+Site: https://example.com
+Twitter: @janedoe
+GitHub: janedoe
+LinkedIn: janedoe
+Location: Earth
+
+/* SITE */
+Last update: 2026/07/08
+Standards: HTML5, CSS3, Open Graph, Schema.org
+Components: Astro, Svelte, Tailwind CSS, MDX
+Built with: Bun
+
+/* SITE PURPOSE */
+This is a customizable personal portfolio and engineering blog template.
+The site features case studies of projects, a blog list, and sleek GSAP-driven layouts.
