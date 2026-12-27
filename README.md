@@ -1,6 +1,6 @@
 # Astro Theme: Editorial Bento
 
-A premium, bold, editorial-style portfolio template built with Astro + Svelte. Designed to showcase projects, experience, blog posts, and case studies with crisp motion and high-contrast bento typography.
+An editorial portfolio with project tiles, MDX case studies and a blog.
 
 ![Preview](public/images/preview.png)
 
@@ -19,7 +19,7 @@ A premium, bold, editorial-style portfolio template built with Astro + Svelte. D
 - Tailwind CSS theme tokens and global styling
 - GSAP scroll-triggered reveals
 - View Transitions between list and detail pages
-- Optional Astro 6 CSP support (enabled via env flag)
+- Optional Astro 7 CSP support (enabled via env flag)
 
 ## Tech Stack
 
@@ -38,7 +38,7 @@ A premium, bold, editorial-style portfolio template built with Astro + Svelte. D
 ## Quick Start
 
 ```bash
-bun install
+bun install --frozen-lockfile
 bun dev
 ```
 
@@ -47,11 +47,11 @@ Open `http://localhost:4321`.
 ## Build and Preview
 
 ```bash
-bun build
-bun preview
+bun run build
+bun run preview
 ```
 
-## Astro 6 Features
+## Astro 7 Features
 
 ### CSP (optional)
 
@@ -60,7 +60,7 @@ Astro CSP is available behind an env toggle because this site currently uses Vie
 Enable it only when testing CSP behavior:
 
 ```bash
-ASTRO_ENABLE_CSP=true bun build
+ASTRO_ENABLE_CSP=true bun run build
 ```
 
 When the variable is not set, CSP remains disabled.
@@ -70,8 +70,8 @@ When the variable is not set, CSP remains disabled.
 | Command | Description |
 | --- | --- |
 | `bun dev` | Start the dev server |
-| `bun build` | Build the production site |
-| `bun preview` | Preview the production build |
+| `bun run build` | Build the production site |
+| `bun run preview` | Preview the production build |
 | `bun lint` | Run Biome lint |
 | `bun format` | Format with Biome |
 
@@ -110,7 +110,7 @@ Modifying this file will automatically update the homepage, bento grid code bloc
 
 ## Deployment
 
-This is a static Astro build. After running `bun build`, you can deploy the generated `dist/` directory to Vercel, Netlify, Cloudflare Pages, GitHub Pages, or any static hosting provider.
+This is a static Astro build. After running `bun run build`, you can deploy the generated `dist/` directory to Vercel, Netlify, Cloudflare Pages, GitHub Pages, or any static hosting provider.
 
 ## License
 
